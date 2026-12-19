@@ -1,7 +1,3 @@
-Updated index.html
-
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -858,8 +854,8 @@ header{
 
         function loadProfileData() {
             const profile = JSON.parse(localStorage.getItem(getCurrentUserPrefix() + 'userProfile')) || {
-                name: "Syed Meeran S",
-                email: JSON.parse(localStorage.getItem('currentUser'))?.email || "syedmeerans.work@gmail.com",
+                name: "Keerthiga Sri S",
+                email: JSON.parse(localStorage.getItem('currentUser'))?.email || "",
                 phone: "",
                 address: ""
             };
@@ -925,7 +921,7 @@ header{
         function submitReview(id) {
             const comment = document.getElementById('rev-input').value;
             if (!comment) return;
-            const profile = JSON.parse(localStorage.getItem(getCurrentUserPrefix() + 'userProfile')) || { name: "Syed Meeran S" };
+            const profile = JSON.parse(localStorage.getItem(getCurrentUserPrefix() + 'userProfile')) || { name: "Keerthiga Sri S" };
             let reviews = JSON.parse(localStorage.getItem(`reviews_${id}`) || "[]");
             reviews.unshift({ user: profile.name, text: comment, date: new Date().toLocaleDateString() });
             localStorage.setItem(`reviews_${id}`, JSON.stringify(reviews));
